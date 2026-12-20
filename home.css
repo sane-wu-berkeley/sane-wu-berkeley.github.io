@@ -72,3 +72,37 @@
  .compact-row {align-items:flex-start}.compact-row span {display:block}
  .compact-footer .compact-wrap {flex-wrap:wrap}
 }
+
+/* Campus photograph and expanded research profile. */
+.intro-grid {grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:center;padding-top:45px;padding-bottom:44px}
+.intro h1 {font-size:clamp(43px,4.5vw,62px)}
+.interest {max-width:620px}
+.intro-contact {border-left:0;border-top:1px solid #8196c2;padding:17px 0 0;margin:20px 0 0;align-self:auto}
+.intro-links {display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.email-link {margin:0}
+.social-links {gap:8px 20px}
+.availability {margin-top:12px}
+.campus-photo {margin:0;min-width:0;align-self:center}
+.campus-photo img {display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-bottom:3px solid var(--gold)}
+.campus-photo figcaption {display:flex;flex-wrap:wrap;justify-content:space-between;gap:3px 12px;margin-top:8px;color:#e1e9f8;font-size:11px;line-height:1.45}
+.campus-photo figcaption a {color:inherit}
+.about-copy p {margin:0 0 13px;font-size:16px;line-height:1.7;color:#384250;max-width:800px}
+.about-copy p:last-child {margin-bottom:0}
+.compact-row p {font-size:14px;color:#515866;margin:4px 0 2px;line-height:1.55}
+@media(max-width:950px) {
+ .intro-grid {grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:30px}
+ .intro h1 {font-size:clamp(38px,5.3vw,52px)}
+ .campus-photo figcaption {display:block}
+ .campus-photo figcaption span {display:block}
+}
+@media(max-width:760px) {
+ .intro-grid {grid-template-columns:1fr;gap:28px}
+ .campus-photo {max-width:600px}
+ .campus-photo figcaption {display:flex}
+}
+@media(max-width:660px) {
+ .intro-grid {display:block;padding-top:30px;padding-bottom:28px}
+ .intro h1 {font-size:clamp(39px,10vw,48px)}
+ .campus-photo {margin-top:26px}
+ .compact-nav nav {gap:14px}
+}
