@@ -427,3 +427,36 @@
     margin-top:4px !important;
   }
 }
+
+
+/* Mobile campus landmark: Sather Tower (the Campanile), not Sather Gate. */
+.mobile-tower-figure {display:none}
+@media(max-width:760px) {
+  .mobile-tower-figure {
+    display:block;
+    grid-column:1;
+    width:100%;
+    margin:8px 0 2px;
+  }
+  .mobile-tower-figure .mobile-sather-photo {
+    display:block !important;
+    width:100%;
+    height:clamp(190px,58vw,260px);
+    object-fit:cover;
+    object-position:center 34%;
+    margin:0;
+    border:1px solid rgba(0,38,118,.14);
+  }
+  .mobile-tower-figure figcaption {
+    margin-top:6px;
+    text-align:right;
+    font-size:10px;
+    line-height:1.4;
+    color:#5c6470;
+  }
+  .mobile-tower-figure figcaption a {
+    color:#5c6470;
+    text-decoration:underline;
+    text-decoration-color:rgba(92,100,112,.45);
+  }
+}
