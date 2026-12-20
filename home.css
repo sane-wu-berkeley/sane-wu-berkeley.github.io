@@ -228,3 +228,48 @@
   -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 86%,rgba(0,0,0,.72) 96%,transparent 100%);
   mask-image:linear-gradient(to bottom,#000 0%,#000 86%,rgba(0,0,0,.72) 96%,transparent 100%);
 }
+
+
+/* Explicit campus image element: immune to pseudo-element background overrides. */
+.intro {
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  background:#f7f8fa;
+}
+.intro::before { content:none !important; display:none !important; }
+.intro > .campus-background {
+  position:absolute;
+  z-index:0;
+  inset:0;
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 43%;
+  opacity:1;
+}
+.intro::after {
+  content:"";
+  position:absolute;
+  z-index:0;
+  inset:0;
+  pointer-events:none;
+  background:
+    linear-gradient(90deg,
+      rgba(255,255,255,.92) 0%,
+      rgba(255,255,255,.84) 28%,
+      rgba(255,255,255,.58) 48%,
+      rgba(255,255,255,.16) 72%,
+      rgba(255,255,255,.04) 100%),
+    linear-gradient(0deg,rgba(255,255,255,.30),transparent 35%);
+}
+.intro > .intro-grid { position:relative; z-index:1; }
+@media(max-width:760px) {
+  .intro > .campus-background { object-position:center 45%; }
+  .intro::after {
+    background:
+      linear-gradient(90deg,rgba(255,255,255,.88),rgba(255,255,255,.66)),
+      linear-gradient(0deg,rgba(255,255,255,.62),transparent 60%);
+  }
+}
