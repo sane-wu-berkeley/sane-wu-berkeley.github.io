@@ -114,7 +114,7 @@
   isolation:isolate;
   overflow:hidden;
   color:var(--ink);
-  background:#f7f8fa url("sather-gate.webp") center 43% / cover no-repeat;
+  background:#f7f8fa url("sather-gate.jpg") center 43% / cover no-repeat;
 }
 .intro::before {
   content:"";
