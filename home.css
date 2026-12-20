@@ -114,17 +114,22 @@
   isolation:isolate;
   overflow:hidden;
   color:var(--ink);
-  background:#f7f8fa url("sather-gate.jpg") center 43% / cover no-repeat;
+  background:#f7f8fa;
 }
 .intro::before {
   content:"";
-  position:absolute;inset:0;z-index:-1;
-  background:
-    linear-gradient(90deg,rgba(255,255,255,.97) 0%,rgba(255,255,255,.94) 36%,rgba(255,255,255,.72) 58%,rgba(255,255,255,.22) 100%),
-    linear-gradient(0deg,rgba(255,255,255,.78),transparent 34%);
+  position:absolute;inset:0;z-index:0;
+  background-image:
+    linear-gradient(90deg,rgba(255,255,255,.90) 0%,rgba(255,255,255,.82) 29%,rgba(255,255,255,.56) 48%,rgba(255,255,255,.10) 76%,rgba(255,255,255,.02) 100%),
+    linear-gradient(0deg,rgba(255,255,255,.34),transparent 34%),
+    url("sather-gate.jpg");
+  background-position:center,center,center 43%;
+  background-size:cover,cover,cover;
+  background-repeat:no-repeat;
 }
-.intro-grid {
+ .intro-grid {
   position:relative;
+  z-index:1;
   grid-template-columns:minmax(0,1.12fr) minmax(280px,.78fr);
   gap:54px;
   min-height:590px;
