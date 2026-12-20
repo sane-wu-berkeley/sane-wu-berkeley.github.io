@@ -402,3 +402,28 @@
   .intro h1 {font-size:36px !important}
   .portrait-wrap,.portrait {height:220px !important;max-height:220px !important}
 }
+
+
+/* Mobile: show Sather Gate as a distinct, full-width campus photograph. */
+.mobile-sather-photo {display:none}
+@media(max-width:760px) {
+  .intro > .campus-background {display:none !important}
+  .intro::after {display:none !important}
+  .mobile-sather-photo {
+    display:block !important;
+    grid-column:1;
+    width:100%;
+    height:clamp(170px,52vw,230px);
+    object-fit:cover;
+    object-position:center 46%;
+    margin:8px 0 2px;
+    border:1px solid rgba(0,38,118,.12);
+  }
+  .intro > .intro-grid {
+    background:#f7f8fa;
+  }
+  .portrait-wrap {
+    background:linear-gradient(180deg,#f7f8fa 0%,rgba(247,248,250,.96) 100%);
+    margin-top:4px !important;
+  }
+}
