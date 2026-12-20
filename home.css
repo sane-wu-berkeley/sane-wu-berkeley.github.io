@@ -473,3 +473,35 @@
   }
   .mobile-tower-figure figcaption {display:none}
 }
+
+
+/* Definitive responsive campus-photo rules */
+.mobile-tower-figure { display:none !important; }
+@media (max-width:760px) {
+  .intro { overflow:hidden; }
+  .intro > .campus-background { display:none !important; }
+  .intro > .intro-grid {
+    display:grid !important;
+    grid-template-columns:minmax(0,1fr) !important;
+    gap:14px !important;
+  }
+  .intro > .intro-grid > .mobile-tower-figure {
+    display:block !important;
+    width:100% !important;
+    min-width:0 !important;
+    margin:8px 0 0 !important;
+    grid-column:1 / -1 !important;
+    position:relative !important;
+    z-index:2 !important;
+  }
+  .intro > .intro-grid > .mobile-tower-figure > .mobile-sather-photo {
+    display:block !important;
+    width:100% !important;
+    height:clamp(180px,56vw,250px) !important;
+    max-width:none !important;
+    margin:0 !important;
+    object-fit:cover !important;
+    object-position:50% 50% !important;
+  }
+  .intro::after { display:none !important; }
+}
