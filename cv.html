@@ -1,28 +1,147 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Academic CV — Zhijin (Sane) Wu</title><meta name="description" content="Curriculum vitae of Zhijin (Sane) Wu, UC Berkeley IEOR."><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="styles.css?v=2"></head><body class="cv-body">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Academic CV — Zhijin (Sane) Wu</title><meta name="description" content="Curriculum vitae of Zhijin (Sane) Wu, UC Berkeley IEOR."><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="styles.css?v=2"><style>@media print { .cv-section h2, .cv-entry-heading { break-after: avoid } .cv-section li { break-inside: avoid } }</style></head><body class="cv-body">
 <main class="cv-page"><div class="cv-tools"><a class="text-link" href="index.html">Return to portfolio</a><button type="button" class="button primary" id="print">Print / save as PDF</button></div>
 <header class="cv-top"><h1>Zhijin (Sane) Wu</h1><p><strong>Master of Analytics · UC Berkeley IEOR</strong></p><p><a href="mailto:sane_wu@berkeley.edu">sane_wu@berkeley.edu</a> · <a href="https://github.com/sane-wu-berkeley">GitHub</a> · <a href="https://linkedin.com/in/sanewu">LinkedIn</a></p><p class="muted">Berkeley, California · Updated December 2026</p></header>
 <section class="cv-section"><h2>Education</h2>
-<div class="cv-entry"><div class="cv-entry-heading"><h3>University of California, Berkeley</h3><time>Aug. 2026–Present</time></div><p>Master of Analytics, Department of Industrial Engineering and Operations Research</p><p>Selected coursework: Optimization Analytics, Risk Modeling and Simulation, Machine Learning and Data Analytics, Introduction to Financial Engineering, and Database Systems.</p></div>
-<div class="cv-entry"><div class="cv-entry-heading"><h3>Peking University</h3><time>Sep. 2023–Jul. 2026</time></div><p>Minor in Economics, National School of Development</p></div>
-<div class="cv-entry"><div class="cv-entry-heading"><h3>Beijing Foreign Studies University</h3><time>Sep. 2022–Jul. 2026</time></div><p>Bachelor of Arts in English, School of English and International Studies — National and Area Studies; English Literature.</p><p>Overall undergraduate GPA: 3.91/4.00.</p></div>
+<div class="cv-entry"><div class="cv-entry-heading"><h3>University of California, Berkeley</h3><time>Aug. 2026–Present</time></div>
+<p><em>Master of Analytics, Department of Industrial Engineering and Operations Research</em> · Berkeley, CA</p>
+<p><strong>Graduate GPA:</strong> 3.731/4.00 (20 units completed).</p>
+<p><strong>Fall 2026 — completed:</strong> Python for Analytics (210), Career Foundations for Analytics (211), Analysis and Design of Databases (215), Introduction to Financial Engineering (221), Optimization Analytics (240), Risk Modeling, Simulation, and Data Analysis (241), and Machine Learning and Data Analytics (242A).</p>
+<p><strong>Spring 2027 — registered:</strong> Financial Engineering Systems I and II (222, 223), Economics of Supply Chains (230), Introduction to Data Modeling, Statistics, and System Simulation (231), Machine Learning and Data Analytics II (242B), and Analytics Lab (243).</p>
+</div>
+<div class="cv-entry"><div class="cv-entry-heading"><h3>Beijing Foreign Studies University</h3><time>Sep. 2022–Jul. 2026</time></div>
+<p><em>Bachelor of Arts in English, School of English and International Studies</em> · Beijing, China</p>
+<p>Studies in National and Area Studies; English Literature.</p>
+</div>
+<div class="cv-entry"><div class="cv-entry-heading"><h3>Peking University</h3><time>Sep. 2023–Jul. 2026</time></div>
+<p><em>Economics, National School of Development</em> · Beijing, China</p>
+</div>
+<p><strong>Overall Undergraduate GPA:</strong> 3.91/4.00.</p>
 </section>
-<section class="cv-section"><h2>Research Interests</h2><p>Optimization and statistical learning for reliable decision-making, language model evaluation in quantitative finance, AI reliability, quantum resource estimation, and applied econometrics.</p></section>
-<section class="cv-section"><h2>Research Manuscripts</h2>
-<div class="cv-entry"><div class="cv-entry-heading"><h3>What the Trading Desk Knows in Fixed Income</h3><time>2026</time></div><p>Knowledge and Practice Gaps in LLM Rates and Securitized-Product Valuation — collaborative manuscript in preparation.</p><ul><li>Helped develop a paired benchmark of 104 valuation questions across rates and securitized products, comparing responses with and without desk methodology notes.</li><li>Distinguished missing financial knowledge from alternative defensible conventions; used reference answers computed independently and numerical checks of error detection.</li><li>In the benchmark, Claude Opus changed 101 answers from incorrect to correct after receiving the note; Gemini Flash-Lite changed 60.</li></ul></div>
-<div class="cv-entry"><div class="cv-entry-heading"><h3>Paying before the Job Offer</h3><time>2026</time></div><p>Timing Frictions, Liquidity, and the Design of High-Skilled Visa Fees — sole-authored working paper. <a href="https://github.com/sane-wu-berkeley/opt-talent-research">Repository</a></p><ul><li>Developed an economic model comparing upfront OPT fee collection with payroll collection after employment begins.</li><li>Analyzed historical STEM OPT extensions with institution-level event studies and a field-level replication; reconstructed eligibility and documented two coding issues affecting spillover estimates.</li></ul></div>
+<section class="cv-section"><h2>Research Interests</h2>
+<p>Optimization and statistical learning for decision-making, language model evaluation in quantitative finance, quantum resource estimation, and applied econometrics in macroeconomics, labor economics, and economic history (cliometrics).</p>
+</section>
+<section class="cv-section" id="papers"><h2>Papers and Manuscripts</h2>
+<div class="cv-entry"><div class="cv-entry-heading"><h3>Trading Desk Context Can Improve LLM Fixed-Income Valuation</h3><time>2026</time></div>
+<p><em>A.&nbsp;Arora, I.&nbsp;Patro, <strong>S.&nbsp;Wu</strong>, N.&nbsp;Seth, F.&nbsp;P.&nbsp;De Girolamo, N.&nbsp;Dave. Submitted to ACL Rolling Review (January 2027 cycle).</em></p>
+<ul>
+<li>Helped develop a paired benchmark of 104 fixed-income valuation questions across rates and securitized products. Each model answers every question twice: with a general fixed-income corpus, and with that corpus plus a short note stating the desk&#x27;s convention.</li>
+<li>Distinguished knowledge gaps (a missing method or fact) from practice gaps (a valid method that differs from the desk&#x27;s). Reference answers are computed with independent programs, and every answer carries a numerical self-check.</li>
+<li>Claude Opus&nbsp;5 moved from wrong to right on 101 of 104 questions once given the desk note, and its self-check caught 1 of its 101 errors. Claude Sonnet&nbsp;5.5 moved on all 104; Gemini&nbsp;3.1 Flash-Lite on 67, with many other answers matching no convention.</li>
+<li>Earlier work included mortgage tranche cash-flow tests, bond-document parsing, and credit-risk summarization. Used cash-flow conservation to distinguish balance errors from questions that require an explicit waterfall convention.</li>
+</ul>
+</div>
+<div class="cv-entry"><div class="cv-entry-heading"><h3><a href="https://ssrn.com/abstract=7820178">Paying before the Job Offer</a></h3><time>2026</time></div>
+<p><em>Timing Frictions, Liquidity, and the Design of High-Skilled Visa Fees. Sole-authored working paper, posted on SSRN December 2026. <a href="https://github.com/sane-wu-berkeley/opt-talent-research">Replication code</a>.</em></p>
+<ul>
+<li>Developed a model of how collecting a proposed Optional Practical Training fee before a job offer can affect graduates&#x27; liquidity, employer financing, and access to U.S. work authorization. The model compares upfront collection with collection from payroll after employment begins.</li>
+<li>Analyzed historical STEM OPT extensions with institution-level event studies using IPEDS degree completions and a field-level replication. Reconstructed eligibility from dated STEM designation lists and identified two eligibility-coding discrepancies affecting estimates of spillovers to domestic degree production. The original authors confirmed both discrepancies and reproduced the corrected estimates; their correction is in preparation.</li>
+<li>Evaluated sensitivity to zero counts and departures from parallel trends. Reported a simulated 12.3%–34.4% reduction in access among otherwise participating STEM master&#x27;s graduates across specified offer-rate and liquidity scenarios. These are model-conditional counterfactuals, not observed job losses; identified data needs for stronger causal evidence.</li>
+</ul>
+</div>
 </section>
 <section class="cv-section"><h2>Additional Research Experience</h2>
-<div class="cv-entry"><div class="cv-entry-heading"><h3>Fault-Tolerant Quantum Resource Estimation</h3><time>2026–Present</time></div><p><a href="https://github.com/sane-wu-berkeley/quantum-transformer-qre">Research repository</a></p><ul><li>Independently estimated resources needed to prepare a GPT-2-scale transformer output state under the paper's optimistic free-QRAM assumptions: approximately 4.9 × 10¹⁴ T gates and 95,000 logical qubits before surface-code mapping.</li><li>Built a Python estimator, resource ledger, and verification tests; audited assumptions about weight normalization, attention, and classical readout.</li></ul></div></section>
-<section class="cv-section"><h2>Selected Technical Projects</h2>
-<div class="cv-entry"><div class="cv-entry-heading"><h3>BagelCal — NaceAI Drexathon</h3><time>2026</time></div><ul><li>Co-developed a multi-advisor decision-support prototype with structured validation and regret-based arbitration; measured risk via weighted 90% CVaR of regret. Team verification suite passed ten checks.</li></ul><a href="https://github.com/sane-wu-berkeley/BagelCal">Repository</a></div>
-<div class="cv-entry"><div class="cv-entry-heading"><h3>DrozyAI — UCSC Hackathon</h3><time>2026</time></div><ul><li>Trained smartwatch and vision models on UL-DD and combined predictions via late fusion; ROC AUC of 0.966, compared with 0.944 for vision and 0.853 for smartwatch data.</li><li>Integrated a local Llama 3.2 advisor with validation and rule-based fallback; measured end-to-end latency of 410–630 ms.</li></ul><a href="https://github.com/sane-wu-berkeley/DrozyAI">Repository</a></div>
-<div class="cv-entry"><div class="cv-entry-heading"><h3>Walmart Gift Circles — Gifting Case Competition</h3><time>2026</time></div><ul><li>Led an eight-person team to deliver a gift-concierge prototype and executive pitch in five days; top-three acceptable gift in 6 of 11 held-out scenarios vs. 1 of 11 for a ratings-only baseline.</li></ul><a href="https://github.com/sane-wu-berkeley/Walmart-Competition-Team-1">Repository</a></div>
-<div class="cv-entry"><div class="cv-entry-heading"><h3>Campus Copilot — Berkeley vs. Stanford Grok Bot Hackathon</h3><time>2026</time></div><ul><li>Co-developed a five-agent workflow and macOS Electron prototype with structured handoffs, append-only history, and stale-data flagging for weekly academic briefs.</li></ul></div></section>
+<div class="cv-entry"><div class="cv-entry-heading"><h3><a href="https://github.com/sane-wu-berkeley/quantum-transformer-qre">Fault-Tolerant Quantum Resource Estimation and Attention Approximation</a></h3><time>2026–Present</time></div>
+<ul>
+<li>Independently estimated the resources needed to prepare an output state for a GPT-2-scale layer in the <a href="https://arxiv.org/abs/2402.16714v3"><em>Quantum Transformer</em> proposal</a>. Under the paper&#x27;s optimistic free-QRAM assumptions, the estimate was approximately 4.9 × 10<sup>14</sup> T gates and 95,000 logical qubits before surface-code mapping.</li>
+<li>Built a Python estimator, resource ledger, and verification tests. Audited assumptions about weight normalization, attention, and classical readout. Shared the derivations and resource tables with Phillip Kerger and Zitian Ni.</li>
+<li>Analyzed how attention normalization can force near-uniform weights; compared mean pooling, temperature scaling, explicit data loading, and matched-output classical baselines. Distinguished logical gate-count estimates from hardware latency and classical readout assumptions.</li>
+<li>Evaluated ideal independent attention sampling across Pythia-160M, OPT-125M, and SmolLM2-135M at context lengths 256, 512, and 1,024. At 435 draws per head, all nine tested model–context pairs met predictive total variation (≤ 0.05) and NLL increase (≤ 0.10 nat) thresholds; separately validated all three models at 256 tokens on 64 fresh articles. These were classical simulations, not hardware runs. Manuscript in preparation.</li>
+</ul>
+</div>
+</section>
+<section class="cv-section" id="projects"><h2>Technical and Course Projects</h2>
+<div class="cv-entry"><div class="cv-entry-heading"><h3><a href="https://github.com/sane-wu-berkeley/Data4Good-2026-Competition">Tempe 911 Call Priority Prediction</a> — 2026 Data4Good Analytics Competition</h3><time>2026</time></div>
+<ul>
+<li>Coordinated a four-person team (Against the Gradient) on a Kaggle task: predicting the dispatch priority, one of seven classes, for 134,462 City of Tempe calls for service in 2025 from 386,456 labeled calls in 2022–2024, scored by balanced accuracy. Set up the shared repository and split modeling, audit, and poster work.</li>
+<li>Developed a LightGBM and CatBoost ensemble using intake features (call type, receipt channel, time, and obscured location) and strictly backward-looking call-history features, including 30-minute, 24-hour, 7-day, and longer recurrence counts. Audited timestamp ties, future-call leakage, category encoding, and train/test consistency.</li>
+<li>Improved 2024 chronological development balanced accuracy from 0.814 for a call-type rule and 0.858 for the original model to 0.9142 (Refine-4); 2023 score 0.9065. Priority&nbsp;6 recall rose from 44.7% for the initial blend to 81.6%, with a precision tradeoff. Team-reported public Kaggle score: 0.902; final rank not claimed.</li>
+<li>Used competition data only, with no post-dispatch fields. Fixed seeds and single-threaded training let two independent clean runs reproduce all 134,462 Refine-4 predictions byte for byte, in exact test-key order.</li>
+</ul>
+</div>
+<div class="cv-entry"><div class="cv-entry-heading"><h3><a href="https://github.com/sane-wu-berkeley/Walmart-Competition-Team-1">Walmart Gift Circles</a> — Walmart Gifting Case Competition</h3><time>2026</time></div>
+<ul>
+<li>Product lead for an eight-person team. Scoped a gift-concierge skill for Walmart&#x27;s Sparky assistant in which recipients opt in to share wishes and saved links on a private hint board, and givers receive three explained picks within budget that arrive by a need-by date. Set the demo scope, ran check-ins and the repository, and delivered a working prototype and a five-minute executive pitch in five days with no budget.</li>
+<li>The ranker filters the catalog by budget, stock, and delivery date before scoring hint and interest matches, ratings, and trend signals. A TF-IDF matcher maps off-site links to the closest Walmart items. Used Google Trends and Wikimedia pageviews over a 102-product sample catalog; stock and delivery were simulated.</li>
+<li>On 11 held-out gift scenarios, an acceptable gift appeared in the top three for 6, compared with 1 for a ratings-only baseline, with no budget or delivery violations. The hint reader parsed 15 of 15 test hints. Gift reasons and notes are filled from templates using only catalog fields and approved hints.</li>
+<li>Co-wrote the business case and a 12-week A/B pilot design with about 202,000 sessions per arm and a pre-set decision rule for scaling.</li>
+</ul>
+</div>
+<div class="cv-entry"><div class="cv-entry-heading"><h3><a href="https://github.com/sane-wu-berkeley/BagelCal">Regret Simulator (BagelCal)</a> — NaceAI Drexathon</h3><time>2026</time></div>
+<ul>
+<li>Co-developed a local Next.js decision-support prototype with four separately prompted Qwen&nbsp;3 advisors running in Ollama. Structured model outputs are validated before Drex selects an action for each advisor and arbitrates among the resulting positions. The interface displays the model&#x27;s initial proposal alongside the Drex selection.</li>
+<li>The numerical engine ranks feasible alternatives from user-defined scores on five criteria at 1-, 5-, and 20-year horizons. For each of three shared scenarios, it computes the utility gap between an alternative and the best feasible fixed choice in that scenario. The objective subtracts a weighted 90% conditional value at risk of regret from mean utility.</li>
+<li>The sensitivity analysis varies one preference weight at a time and renormalizes the others. The document workflow uses Nace Document Intelligence for optional PDF extraction and keeps page-level evidence for user review before incorporating extracted inputs.</li>
+<li>The <a href="https://github.com/sane-wu-berkeley/BagelCal/blob/main/frontend/docs/verification.md">verification record</a> documents an end-to-end fictional case and ten passing automated checks for feasibility, regret arithmetic, input validation, and exclusion of illustrative assumptions from live inputs.</li>
+</ul>
+</div>
+<div class="cv-entry"><div class="cv-entry-heading"><h3><a href="https://github.com/sane-wu-berkeley/Optimization-Survivors">Campus Copilot</a> — Berkeley vs. Stanford Grok Bot Hackathon</h3><time>2026</time></div>
+<ul>
+<li>Co-developed a five-agent Grok Bot workflow. The manager aggregates <a href="https://github.com/sane-wu-berkeley/Optimization-Survivors/blob/main/docs/handoff-contract.md">structured handoff records</a> from four specialists. Deadline records carry a course, item, due time, and source link. Other records cover practice material, topic mastery, and internship or career-fair matches.</li>
+<li>The study workflow asks students to attempt questions independently before showing feedback. The coach distinguishes work completed independently from work completed with help. The practice builder uses course material and exam guidance, and the manager triggers check-ins within seven days of an exam.</li>
+<li>The companion macOS Electron prototype uses a synced folder for dashboard state, an append-only change history, and JSON inbox/outbox files. The manager flags stale or missing handoffs in the weekly brief so unverified dates and links do not enter it as facts.</li>
+<li>Tested the row-level calendar approval rule with sample deadlines. The export design admits only explicitly approved, unchanged rows into the <code>.ics</code> file. The career workflow presents ranked opportunities for review and leaves application and registration decisions to the student.</li>
+</ul>
+</div>
+<div class="cv-entry"><div class="cv-entry-heading"><h3><a href="https://github.com/sane-wu-berkeley/DrozyAI">DrozyAI</a>: Multimodal Drowsiness Detection — UCSC Hackathon</h3><time>2026</time></div>
+<ul>
+<li>Built separate predictors for smartwatch signals and visual inputs using UL-DD (19 subjects, 35 sessions, approximately 84,000 rows). Combined their outputs at the prediction stage using late fusion and retained the individual models as comparison baselines.</li>
+<li>Compared ranking performance and missed detections in the project evaluation. ROC AUC was 0.853 for smartwatch inputs, 0.944 for vision, and 0.966 for the fused model. The reported missed-drowsy rate fell from 30.7% to 15.4%.</li>
+<li>Integrated a local Llama&nbsp;3.2 advisor through Ollama. Validated generated output against a JSON schema, retried invalid responses, and used a rule-based fallback when generation did not yield a valid result. Measured end-to-end latency of 410–630 ms.</li>
+</ul>
+</div>
+<div class="cv-entry"><div class="cv-entry-heading"><h3><a href="https://github.com/sane-wu-berkeley/Portfolio-Decision-Enhancement-Based-on-Risk-Prediction">Industry Risk Forecasting and Robust Portfolio Allocation</a> — IEOR 242A</h3><time>2026</time></div>
+<ul>
+<li>Built the initial Python data-preparation and validation pipeline for ten Kenneth French industry portfolios and the daily risk-free rate: 6,539 trading dates (2000–2025), 65,210 eligible asset-date modeling rows, no duplicate dates or unmatched risk-free rates. Applied forecast-origin, next-close execution, and label-boundary checks.</li>
+<li>Evaluated regularized linear and nonlinear models, shifting from weekly return prediction to five-day RMS risk prediction; the team&#x27;s final Ridge model reduced forecast MAE by about 20% relative to trailing risk.</li>
+<li>Compared nominal CVaR and Wasserstein-robust allocation, transaction costs, and concentration caps. In the team&#x27;s matched-timing study over 590 rebalances, replacing trailing risk with Ridge reduced average turnover from 0.414 to 0.083. Ridge reduced worst-5% weekly loss (6.18% to 5.71%) versus equal weights but had lower terminal wealth. Historical comparisons are exploratory.</li>
+</ul>
+</div>
+<div class="cv-entry"><div class="cv-entry-heading"><h3>Socratic Porch — Relational Database Design, IEOR 215</h3><time>2026</time></div>
+<ul>
+<li>Proposed a fictional bookstore and cafe and contributed to the relational schema and SQL analysis. Built and verified a SQL-to-Python event-planning workflow on ten synthetic events under three scenarios; translated business constraints into an integer-programming allocation comparison.</li>
+</ul>
+</div>
+</section>
 <section class="cv-section"><h2>Professional Experience</h2>
-<div class="cv-entry"><div class="cv-entry-heading"><h3>Beijing Zhilian Yixin Technology Consulting — Analyst Intern</h3><time>Jul.–Sep. 2025</time></div><p>Tested price data for grid trading and helped revise algorithmic trading rules.</p></div>
-<div class="cv-entry"><div class="cv-entry-heading"><h3>Beijing ALAN Asset Management — Investment Analyst Intern</h3><time>Jul. 2024–Jan. 2025</time></div><p>Compiled valuation and financing inputs for real estate and infrastructure investment reviews.</p></div>
-<div class="cv-entry"><div class="cv-entry-heading"><h3>Zheshang Securities — Electrical Equipment &amp; New Energy Analyst Intern</h3><time>May–Aug. 2024</time></div><p>Maintained industry databases in Excel VBA and compared domestic and international sector markets.</p></div>
-<div class="cv-entry"><div class="cv-entry-heading"><h3>China Securities — Consulting Intern, Operations Department</h3><time>Jul.–Aug. 2023</time></div><p>Built financial assessments and compared risk and return across investment products.</p></div></section>
-<section class="cv-section"><h2>Honors &amp; Leadership</h2><ul><li>National First Prize, Chinese University Debate Championship (2024).</li><li>English as a Foreign Language Champion, Northeast Asian Debating Championship (2023).</li><li>First Prize Scholarship, Beijing Foreign Studies University (2024).</li><li>Captain, BFSU English Debate Society (2022–2026).</li><li>Project Lead, National Undergraduate Training Program for Innovation and Entrepreneurship (2024–2025).</li></ul></section>
-<section class="cv-section"><h2>Technical Skills &amp; Languages</h2><p>Python (NumPy, pandas, scikit-learn, PyTorch), R, SQL, Stata, SPSS, Excel/VBA, Git, Flask, Streamlit, Next.js, Electron, Ollama, vLLM.</p><p>Chinese (native), English (professional), Spanish (classroom study).</p></section>
+<div class="cv-entry"><div class="cv-entry-heading"><h3>Beijing Zhilian Yixin Technology Consulting Co., Ltd.</h3><time>Jul. 2025–Sep. 2025</time></div>
+<p><em>Analyst Intern</em> · Beijing, China</p>
+<ul>
+<li>Tested the data used to evaluate an investment strategy built around a grid of price levels. Worked on the data inputs to the strategy evaluation and the algorithm that translated those inputs into trading rules.</li>
+<li>Contributed to revisions of the strategy implementation, connecting findings from data testing to changes in the algorithm&#x27;s trading logic.</li>
+</ul>
+</div>
+<div class="cv-entry"><div class="cv-entry-heading"><h3>Beijing ALAN Asset Management Co., Ltd.</h3><time>Jul. 2024–Jan. 2025</time></div>
+<p><em>Real Estate and Infrastructure Investment Analyst Intern</em> · Beijing, China</p>
+<ul>
+<li>Compiled property price estimates, mortgage rates, and asset-package valuations for real estate and infrastructure investment reviews. Treated property prices as asset-level inputs and mortgage rates as financing inputs.</li>
+<li>Analyzed individual property information alongside package-level valuations. Used both sets of inputs to support assessments that considered the assets and the terms on which they could be financed.</li>
+</ul>
+</div>
+<div class="cv-entry"><div class="cv-entry-heading"><h3>Zheshang Securities Co., Ltd.</h3><time>May 2024–Aug. 2024</time></div>
+<p><em>Electrical Equipment and New Energy Analyst Intern</em> · Shanghai, China</p>
+<ul>
+<li>Collected publicly available data on the electrical equipment and new energy industries and maintained research databases covering Chinese and international markets.</li>
+<li>Used Excel VBA to maintain and analyze the industry datasets. Contributed comparisons drawn from the domestic and international series to quantitative sections of sector research reports.</li>
+</ul>
+</div>
+<div class="cv-entry"><div class="cv-entry-heading"><h3>China Securities Co., Ltd.</h3><time>Jul. 2023–Aug. 2023</time></div>
+<p><em>Consulting Intern, Operations Department</em> · Nanchang, China</p>
+<ul>
+<li>Built Excel assessments of clients&#x27; financial positions and organized the inputs used in investment suitability reviews.</li>
+<li>Compared stocks, bonds, and real estate funds on their risk and return profiles. Summarized product comparisons alongside client financial assessments to support portfolio suitability reviews and associated compliance documentation.</li>
+</ul>
+</div>
+</section>
+<section class="cv-section"><h2>Honors and Leadership</h2>
+<p><strong>National First Prize</strong>, Chinese University Debate Championship (2024).</p>
+<p><strong>English as a Foreign Language Champion</strong>, Northeast Asian Debating Championship (2023).</p>
+<p><strong>First Prize Scholarship</strong>, Beijing Foreign Studies University (2024).</p>
+<p><strong>Captain</strong>, BFSU English Debate Society (2022–2026).</p>
+<p><strong>Student Volunteer</strong>, INFORMS Annual Meeting (2026).</p>
+<p><strong>Project Lead</strong>, National Undergraduate Training Program for Innovation and Entrepreneurship (2024–2025). Developed the business concept and marketing plan for a university-level project on technology-enabled elder care.</p>
+</section>
+<section class="cv-section"><h2>Technical Skills and Languages</h2>
+<p><strong>Technical Skills:</strong> Python (NumPy, pandas, scikit-learn, PyTorch, LightGBM, CatBoost), R, SQL, Stata, SPSS, Excel/VBA, Git, Parquet, MySQL, MongoDB, Flask, Streamlit, Next.js, Electron, Ollama, and vLLM.</p>
+<p><strong>Languages:</strong> Chinese (native), English (professional), Spanish (classroom study).</p>
+</section>
 </main><script>document.getElementById('print').addEventListener('click',()=>window.print());</script></body></html>
